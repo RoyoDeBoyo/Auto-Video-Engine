@@ -1,0 +1,1 @@
+"C:/Program Files/Adobe/Adobe Premiere Pro 2025/Adobe Premiere Pro.exe" -s "C:/Users/royod/Documents/GitHub/AITTS/AutoRedditTiktok/AutoPremierePro/PremierePro.jsx"
