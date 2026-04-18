@@ -1,5 +1,8 @@
 # Auto-Video-Engine
-An automated Proof of Concept program that takes reddit stories and turns them into short videos for YouTube or TikTok
+An automated Proof of Concept program that takes reddit stories and turns them into short videos for YouTube or TikTok.
+
+Examples can be found here:
+https://www.youtube.com/playlist?list=PLZAnljj_DoLVXf0sSDrYxGx6muQF8NayX
 
 Important stps needed in order to run this program properly.
 1. pip install google-cloud-texttospeech
